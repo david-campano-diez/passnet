@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | PassNet</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/contact.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="team.html">Team</a>
+      <a href="blog.html">Blog</a>
+      <a href="partners.html">Partners</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact us</h1>
+    <p>Ask for a demo or tell us about your club.</p>
+    <form id="contact-form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="club">Club (optional)</label>
+      <input id="club" name="club">
+
+      <label for="type">Type of enquiry</label>
+      <select id="type" name="type" required>
+        <option value="">Choose one</option>
+        <option>Demo request</option>
+        <option>Information</option>
+        <option>Partnership</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <label class="check"><input type="checkbox" name="privacy" required> I accept the <a href="faq.html">privacy policy</a></label>
+
+      <button type="submit">Send message</button>
+      <p id="form-status" role="status"></p>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 PassNet. Fictional startup for a university project.</p>
+  </footer>
+  <script src="../js/contact.js"></script>
+</body>
+</html>

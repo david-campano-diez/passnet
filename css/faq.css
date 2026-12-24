@@ -1,0 +1,12 @@
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px; font-family: "Trebuchet MS", Arial, sans-serif; line-height: 1.6; }
+main h1 { color: #0f3d2e; font-size: 2.2rem; line-height: 1.2; }
+main h2 { color: #0f3d2e; margin-top: 40px; border-bottom: 4px solid #ffd23f; }
+main details { background: #fff; color: #14211b; border: 1px solid #c9ddd2; border-left: 6px solid #0f3d2e; border-radius: 8px; margin-bottom: 12px; }
+main summary { display: flex; justify-content: space-between; gap: 12px; padding: 16px; font-weight: bold; cursor: pointer; list-style: none; }
+main summary::-webkit-details-marker { display: none; }
+main summary::after { content: "+"; font-size: 1.4rem; line-height: 1; }
+main summary:hover { background: #e3ede7; }
+main summary:focus-visible { outline: 3px solid #ffd23f; }
+main details[open] { border-left-color: #ffd23f; }
+main details[open] summary::after { content: "−"; }
+main details p { margin: 0; padding: 0 16px 16px; }

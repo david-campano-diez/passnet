@@ -1,0 +1,5 @@
+main { max-width: 600px; margin: 0 auto; padding: 20px; }
+#contact-form { display: flex; flex-direction: column; gap: 8px; }
+#contact-form input, #contact-form select, #contact-form textarea { font: inherit; padding: 8px; }
+#contact-form .check input { width: auto; }
+#contact-form button { font: inherit; padding: 10px; cursor: pointer; }
