@@ -1,42 +1,84 @@
-# PassNet
+# PassNet — Design Detailed Document (DDD)
 
-PassNet is a modular, responsive web application built as a collaborative team project to connect, organize, and manage information clearly across devices.
+PassNet is a modular, responsive web application created by a collaborative student team to present our startup, product value proposition, business model, partners, and team profiles.
 
-## Project Structure
+## Live Demo & Repository
+
+- **Live Web Application (GitHub Pages):** https://david-campano-diez.github.io/passnet/
+- **GitHub Repository:** https://github.com/david-campano-diez/passnet
+
+## 1. Product Design
+
+- **Concept & Problem Solved:** PassNet is a platform for modest football clubs and youth academies that cannot afford expensive analytics tools. 
+- **Target Audience & User Need:** A coach can upload passes from a match and gets: the team's passing network graph. The key players and best connections and a report to prepare for the next match. Thanks to this, the team's performance will be able to improve.
+- **Value Proposition:** PassNet doesn't need expensive hardware, data can be collected by a person, less accurate, but cheaper. More affordable web-based pricing. Translating mathematical data into football-specific insights. Enhanced privacy for players. 
+
+## 2. Role Assignment Criteria
+
+Each team member was assigned a startup role based on individual skills, interests, and balanced workload:
+
+| Member | Role | Main Responsibilities |
+| :--- | :--- | :--- |
+| **Jaime Caruana Balboa** | CEO & CTO | Overall vision, strategy, technical architecture, and engineering roadmap. |
+| **Rodrigo Ariza Dopico** | CPO | Product vision, user needs, feature prioritization, and product-market alignment. |
+| **Yahia Borhane Assas** | CMO | Brand positioning, growth, audience acquisition, marketing campaigns, and communications. |
+| **Laura García de Vinuesa Fernández** | COO | Day-to-day operations, internal workflows, documentation, and execution efficiency. |
+| **Jorge Vila Pascual** | CFO | Budgeting, financial planning, pricing plans, and unit economics. |
+| **David Campano Díez** | Lead Designer / UX-UI Lead | Brand identity, visual design system, CSS architecture, homepage layout, and interface usability. |
+
+## 3. Navigation Map (Sitemap) & Project Structure
 
 ```text
 passnet/
-├── assets/          # Images, icons, and static media
+├── assets/
+│   ├── images/          # Real team member photos, icons, and visual assets
+│   └── docs/            # Downloadable PDF CVs and startup documents
 ├── css/
-│   ├── global.css   # Design tokens, reset, layout, header/footer, shared components
-│   ├── home.css     # Styles specific to index.html
-│   ├── faq.css      # Styles specific to public/faq.html
-│   └── contact.css  # Styles specific to public/contact.html
-├── data/            # Data files
-├── js/              # JavaScript modules
+│   ├── global.css       # Design tokens (:root), reset, layout, shared header/footer
+│   ├── home.css         # Styles specific to index.html
+│   ├── faq.css          # Styles specific to public/faq.html
+│   └── contact.css      # Styles specific to public/contact.html
+├── data/                # Static JSON data files (optional)
+├── js/                  # Client-side JavaScript modules
 ├── public/
-│   ├── faq.html     # Frequently Asked Questions page
-│   └── contact.html # Contact page
-├── index.html       # Main homepage
-├── 404.html         # Custom error page for GitHub Pages
-└── README.md        # Project documentation
+│   ├── product.html     # Product details, features, and pricing
+│   ├── about.html       # Mission, vision, and company story
+│   ├── team.html        # Organizational chart and links to member pages
+│   ├── david.html       # Individual member page (plus one page per member)
+│   ├── blog.html        # News, updates, and case studies
+│   ├── partners.html    # Real partner companies (minimum 4)
+│   ├── contact.html     # Contact / demo request form (client-side validation)
+│   └── faq.html         # Frequently Asked Questions and legal notices
+├── index.html           # Main landing page
+├── 404.html             # Custom error page for GitHub Pages
+├── LICENSE              # Project license
+├── .gitignore           # Excluded OS/editor temporary files
+└── README.md            # Design Detailed Document (DDD)
 ```
 
-## Key Features
+## 4. Technologies Used
 
-- **Modular CSS Architecture:** Centralized design tokens (`:root` variables) in `css/global.css` paired with page-specific stylesheets.
-- **Responsive Design:** Mobile-first approach using CSS Grid and Flexbox to adapt smoothly to desktop, tablet, and mobile screens.
-- **Consistent Navigation:** Shared header and footer structure across pages, using relative paths (`../`) inside `/public/`.
-- **Custom 404 Page:** Integrated `404.html` automatically served by GitHub Pages on broken or invalid URLs.
-- **English-Language UI:** Consistent `lang="en"` attribute and English interface throughout the site.
+- **HTML5:** Semantic structure (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) with consistent `lang="en"` attributes and accessible relative paths (`../` inside `/public/`).
+- **CSS3 (Modular Architecture):** Centralized design tokens (`:root` variables) in `css/global.css` combined with page-specific stylesheets for maintainability and responsive design using Flexbox and CSS Grid.
+- **Client-Side JavaScript:** Used for interactive components and client-side form validation without requiring a backend server.
+- **Git & GitHub Pages:** Used for version control, incremental team collaboration, and static web hosting.
 
-## How to Run Locally
+## 5. Partner Selection
 
-1. Clone the repository: `git clone <your-repository-url>`
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser (or use the **Live Server** extension).
+We selected real companies genuinely related to PassNet's sector and technology:
 
-## Team Git Workflow
+1. **`[Partner Company 1]`:** `[Brief explanation of relevance and official website link.]`
+2. **`[Partner Company 2]`:** `[Brief explanation of relevance and official website link.]`
+3. **`[Partner Company 3]`:** `[Brief explanation of relevance and official website link.]`
+4. **`[Partner Company 4]`:** `[Brief explanation of relevance and official website link.]`
+
+## 6. Description of Our Team Work
+
+- The repository was organized following a clean static web archetype so all members can work in parallel on separate pages and stylesheets.
+- Every team member contributes incrementally with at least **five separate pushes** to ensure proper version tracking.
+- Shared header and footer components maintain visual and navigation consistency across the entire application.
+
+### Team Git Workflow
 
 ```bash
 git pull
@@ -44,3 +86,19 @@ git add <file-name>
 git commit -m "feat: concise description in English"
 git push
 ```
+
+## 7. Problems During Development
+
+- **File paths & extensions:** Fixed mismatches between relative paths (e.g., `assets/images/david.jpeg` vs. `.jpg`) and verified `../` paths inside `/public/` pages.
+- **Git synchronization & merge conflicts:** Resolved by adopting a `git pull` before every commit and working on modular CSS/HTML files.
+- **Responsive layout:** Standardized image sizing (`object-fit: cover`) and card grids to prevent visual distortion on different screen sizes.
+
+## 8. Conclusions
+
+Building PassNet allowed the team to combine startup planning with practical web development skills. Using a modular CSS architecture and an incremental Git workflow made collaboration smoother, improved code organization, and prepared the project for reliable deployment on GitHub Pages.
+
+## How to Run Locally
+
+1. Clone the repository: `git clone https://github.com/david-campano-diez/passnet.git`
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser (or use the **Live Server** extension).
