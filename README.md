@@ -59,7 +59,10 @@ passnet/
 ## 4. Technologies Used
 
 - **HTML5:** Semantic structure (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) with consistent `lang="en"` attributes and accessible relative paths (`../` inside `/public/`).
-- **CSS3 (Modular Architecture):** Centralized design tokens (`:root` variables) in `css/global.css` combined with page-specific stylesheets for maintainability and responsive design using Flexbox and CSS Grid.
+- **CSS3 (Modular Architecture & Design System):**
+  - **`css/global.css`:** Acts as our centralized design system. Defines global CSS variables (`:root` for the corporate color palette, typography, spacing, and shadows) as well as shared styles for the common `header` and `footer` components.
+  - **Page-specific stylesheets:** Each key view has its own dedicated CSS file (`css/home.css`, `css/contact.css`, `css/faq.css`, `css/team.css`, `css/member.css`) to keep the codebase clean, modular, and easy to maintain across team members.
+  - **Responsive Design:** Implemented flexible layouts using **Flexbox** and **CSS Grid**, combined with media queries to ensure a seamless experience across both mobile and desktop screens.
 - **Client-Side JavaScript:** Used for interactive components and client-side form validation without requiring a backend server.
 - **Git & GitHub Pages:** Used for version control, incremental team collaboration, and static web hosting.
 
@@ -92,7 +95,13 @@ git push
 - **File paths & extensions:** Fixed mismatches between relative paths (e.g., `assets/images/david.jpeg` vs. `.jpg`) and verified `../` paths inside `/public/` pages.
 - **Git synchronization & merge conflicts:** Resolved by adopting a `git pull` before every commit and working on modular CSS/HTML files.
 - **Responsive layout:** Standardized image sizing (`object-fit: cover`) and card grids to prevent visual distortion on different screen sizes.
-
+- **Photo cropping & framing in galleries/profiles:**
+  - *Problem:* Team member photos had different aspect ratios, causing cards to deform or awkwardly crop subjects.
+  - *Solution:* Applied `object-fit: cover` / `object-fit: contain` combined with `object-position` inside fixed-height containers to preserve proportions without distortion.
+- **Visual consistency of the logo and navigation bar:**
+  - *Problem:* Navigating between root pages (`index.html`) and subpages inside `/public/` occasionally broke relative logo links or visual alignment.
+  - *Solution:* Standardized relative paths (`../` inside `/public/`) and unified shared CSS classes and transitions for the navigation bar across the entire site.
+  
 ## 8. Conclusions
 
 Building PassNet allowed the team to combine startup planning with practical web development skills. Using a modular CSS architecture and an incremental Git workflow made collaboration smoother, improved code organization, and prepared the project for reliable deployment on GitHub Pages.
