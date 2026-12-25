@@ -1,0 +1,32 @@
+/* =========================================
+   PassNet - Home Page Styles (home.css)
+   ========================================= */
+
+.hero {
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+
+.hero-accent {
+  color: var(--color-accent);
+}
+
+.hero-subtitle {
+  max-width: 650px;
+  margin: 1rem auto 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.features {
+  padding: 2rem 0 4rem;
+}
+
+.features-title {
+  text-align: center;
+}
