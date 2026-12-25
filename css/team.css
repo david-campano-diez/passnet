@@ -20,6 +20,10 @@
   text-decoration: none;
 }
 
+.brand span {
+  color: #10b981;
+}
+
 .main-nav ul {
   display: flex;
   list-style: none;
