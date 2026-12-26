@@ -13,6 +13,20 @@ PassNet is a modular, responsive web application created by a collaborative stud
 - **Target Audience & User Need:** A coach can upload passes from a match and gets: the team's passing network graph. The key players and best connections and a report to prepare for the next match. Thanks to this, the team's performance will be able to improve.
 - **Value Proposition:** PassNet doesn't need expensive hardware, data can be collected by a person, less accurate, but cheaper. More affordable web-based pricing. Translating mathematical data into football-specific insights. Enhanced privacy for players. 
 
+### Business Model
+
+PassNet works as a subscription with three plans:
+
+| Plan | Price | Includes |
+| :--- | :--- | :--- |
+| Coach | Free | 1 team, 2 match reports a month |
+| Club | €15/month or €150/year | 1 team, unlimited match reports |
+| Academy | €39/month or €390/year | Up to 8 teams |
+
+The free plan lets coaches try PassNet before paying, and the prices are low because our users are small clubs.
+
+**Estimates for one monthly Club customer:** it costs us about €3 a month to serve, leaving a €12 margin. Getting that customer costs about €60, which we recover in 5 months. If they stay 20 months, they bring in €240 of margin. With €300 of fixed costs a month (without salaries), we would break even with 25 Club customers.
+
 ## 2. Role Assignment Criteria
 
 Each team member was assigned a startup role based on individual skills, interests, and balanced workload:
