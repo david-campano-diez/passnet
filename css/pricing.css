@@ -1,0 +1,7 @@
+.billing { display: inline-flex; gap: .5rem; margin-bottom: 1.5rem; cursor: pointer; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+.plan { display: flex; flex-direction: column; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.75rem; }
+.plan-main { border: 2px solid var(--color-accent); }
+.plan .price { font-size: 1.8rem; font-weight: 700; color: var(--color-primary); }
+.plan ul { padding-left: 1.2rem; margin-bottom: 1.5rem; }
+.plan .btn-primary { margin-top: auto; text-align: center; }
