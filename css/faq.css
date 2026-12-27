@@ -1,22 +1,11 @@
-/* Dark background and green accent, like the header */
-body { background: #0b132b; }
-main.container h1, main.container h2 { color: #fff; }
-main.container p { color: #cbd5e1; }
-.intro { text-align: center; margin-bottom: 3rem; }
-.intro h1 { font-size: 2.4rem; }
-.intro h1::after { content: ""; display: block; width: 60px; height: 4px; margin: 0.75rem auto; background: var(--color-accent); }
-.site-footer { border-top: 1px solid #1e2a47; }
-main.container { max-width: 760px; }
+/* Same look as the Product page */
+.intro { margin-bottom: 2rem; }
+.intro h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
 main section { margin-bottom: 3rem; }
-main section h2 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
-main.container section h2 { color: var(--color-accent); }
-details { border-bottom: 1px solid #24314f; }
-summary { display: flex; justify-content: space-between; gap: 1rem; padding: 1.1rem 0; color: #fff; font-weight: 600; cursor: pointer; list-style: none; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; color: var(--color-accent); font-size: 1.4rem; line-height: 1.2; }
-details[open] summary::after { content: "−"; }
-summary:hover { color: var(--color-accent); }
-details p { padding-bottom: 1.25rem; }
-details a { color: var(--color-accent); text-decoration: underline; }
-.help { text-align: center; }
+main section h2 { margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.card-faq { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 16px; padding: 2rem; }
+.card-faq:hover { border: 1px solid var(--color-accent); box-shadow: var(--shadow-md); }
+.card-faq h3 { font-size: 1.15rem; margin-bottom: 0.75rem; }
+.card-faq a { color: var(--color-accent-hover); font-weight: 600; }
 .help h2 { margin-bottom: 1rem; }
