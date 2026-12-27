@@ -29,13 +29,24 @@
   <header>
     <div class="container navbar">
       <a href="index.html" class="logo">Pass<span>Net</span></a>
-      <nav>
-        <ul class="nav-links">
+      <nav aria-label="Main navigation">
+        <ul>
           <li><a href="index.html">Home</a></li>
+          <li><a href="public/product.html">Product</a></li>
+          <li><a href="public/about.html">About</a></li>
+          <li><a href="public/team.html">Team</a></li>
+          <li><a href="public/partners.html">Partners</a></li>
+          <li><a href="public/blog.html">Blog</a></li>
           <li><a href="public/faq.html">FAQ</a></li>
           <li><a href="public/contact.html">Contact</a></li>
         </ul>
       </nav>
+      <script>
+        // GitHub Pages retains the requested path when a menu destination is missing.
+        for (const link of document.querySelectorAll('header nav a')) {
+          if (link.pathname === location.pathname) link.setAttribute('aria-current', 'page');
+        }
+      </script>
     </div>
   </header>
 
