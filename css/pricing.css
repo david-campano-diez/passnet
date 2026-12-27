@@ -5,3 +5,66 @@
 .plan .price { font-size: 1.8rem; font-weight: 700; color: var(--color-primary); }
 .plan ul { padding-left: 1.2rem; margin-bottom: 1.5rem; }
 .plan .btn-primary { margin-top: auto; text-align: center; }
+
+.comparison {
+  margin-top: 3rem;
+}
+
+.comparison-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.comparison table {
+  width: 100%;
+  min-width: 39rem;
+  border-spacing: 0;
+  table-layout: fixed;
+  background: var(--color-surface);
+}
+
+.comparison th, .comparison td {
+  padding: .85rem .75rem;
+  text-align: center;
+}
+
+.comparison th:first-child {
+  position: sticky;
+  left: 0;
+  width: 31%;
+  text-align: left;
+}
+
+.comparison thead th {
+  background: var(--color-primary);
+  color: white;
+}
+
+.comparison thead span {
+  display: block;
+  font-size: .9rem;
+  font-weight: 500;
+  color: #6ee7b7;
+}
+
+.comparison tbody th, .comparison td {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  font-size: .95rem;
+}
+
+.comparison tbody th {
+  font-weight: 600;
+}
+
+.comparison tbody tr:nth-child(even) > * {
+  background: var(--color-bg);
+}
+
+@media (max-width: 700px) {
+  .comparison table { min-width: 30rem; }
+  .comparison th, .comparison td { padding: .75rem .35rem; }
+  .comparison tbody th, .comparison td, .comparison thead span { font-size: .85rem; }
+}
