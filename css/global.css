@@ -273,3 +273,16 @@ header nav a {
 header nav a[aria-current="page"] {
   color: #10b981;
 }
+
+.logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0 !important; /* Quita el espacio entre "Pass" y "Net" */
+}
+
+.logo-img {
+  height: 36px;
+  width: auto;
+  margin-right: 0.45rem; /* Espacio solo entre el icono y el texto */
+  object-fit: contain;
+}
