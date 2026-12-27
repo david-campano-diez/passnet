@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PassNet | Page Not Found</title>
+  <!-- GitHub Pages keeps the missing URL, even several folders below the site root. -->
+  <base href="/passnet/" />
+  <script>
+    // Keep relative paths for local files, the archive preview and root-hosted dev servers.
+    if (!location.pathname.startsWith('/passnet/') || location.protocol === 'file:') {
+      document.querySelector('base').remove();
+    }
+  </script>
 
   <!-- Google Fonts: Poppins (headings) and Inter (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
