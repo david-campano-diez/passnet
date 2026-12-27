@@ -28,13 +28,13 @@
     <section class="intro">
       <div>
         <h1>About PassNet</h1>
-        <p>We help grassroots football coaches see how their team moves the ball. A list of passes becomes a map showing which players combine most often and who struggles to get involved.</p>
+        <p>PassNet is a football analytics project for grassroots clubs and youth academies. A coach records who passed to whom, and PassNet turns those notes into a passing map and a match report. The aim is to help coaches decide what to practise next, even without tracking cameras.</p>
         <a class="btn-primary" href="product.html">Explore our plans</a>
       </div>
       <figure>
         <img src="../assets/images/about-passing-map.svg" width="480" height="288"
              alt="Sample passing map with strong links through midfield and a single thin line to the right winger.">
-        <figcaption>Thicker lines show more passes between two players.</figcaption>
+        <figcaption>This overview combines passes in both directions. Thicker lines show more exchanges between players.</figcaption>
       </figure>
     </section>
 
@@ -53,23 +53,56 @@
       </div>
     </section>
 
+    <section class="network">
+      <h2>How graph theory explains a match</h2>
+      <p>Two midfielders can each complete 20 passes and play very different roles. One might exchange short passes with the same defender. The other might connect both wings to the attack. Graph theory helps us spot that difference.</p>
+      <div class="goals">
+        <div>
+          <h3>Players and passes</h3>
+          <p>Each player is a <strong>node</strong>. A completed pass creates a directed link, called an <strong>edge</strong>, from the passer to the receiver. Its <strong>weight</strong> counts how many times the same player passed to that teammate during the match.</p>
+        </div>
+        <div>
+          <h3>Reach and volume</h3>
+          <p>A player’s <strong>out-degree</strong> counts the different teammates they passed to. Their <strong>in-degree</strong> counts the teammates who passed to them. Adding the weights of their outgoing edges gives their total completed passes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="example">
+      <div>
+        <h2>Where did the right winger go?</h2>
+        <p>In this sample first half, our midfielder, No. 8, completed 20 passes to three teammates. Twelve went to the left winger and only two to the right. That gives No. 8 an out-degree of three, with 60% of passes going left and 10% going right.</p>
+        <p>Was the right winger tightly marked, or did No. 8 miss an open passing option? The counts alone cannot tell us. A coach could review those moments with both players, then practise switching play when the far side is free.</p>
+      </div>
+      <figure>
+        <figcaption>Completed passes from No. 8 · First half</figcaption>
+        <ul class="pass-counts">
+          <li>Left winger (No. 11) <strong>12</strong><meter min="0" max="20" value="12" aria-label="Passes to the left winger">12 of 20</meter></li>
+          <li>Striker (No. 9) <strong>6</strong><meter min="0" max="20" value="6" aria-label="Passes to the striker">6 of 20</meter></li>
+          <li>Right winger (No. 7) <strong>2</strong><meter min="0" max="20" value="2" aria-label="Passes to the right winger">2 of 20</meter></li>
+        </ul>
+      </figure>
+    </section>
+
     <section class="features">
       <h2>What does PassNet offer?</h2>
+      <p>Our planned subscriptions range from a free passing map for one team to shared match reports for an entire academy.</p>
       <div class="grid-3">
         <article class="card">
-          <h3>Fast &amp; Simple</h3>
-          <p>Clear structure and intuitive navigation so you can find what you need without complications.</p>
+          <h3>Coach · Free</h3>
+          <p>Map one team’s passing network and review two match reports a month. Use the map to see which players combine often and who rarely receives the ball.</p>
         </article>
         <article class="card">
-          <h3>Responsive Design</h3>
-          <p>Optimized for desktops, tablets, and mobile devices using CSS Grid, Flexbox, and design tokens.</p>
+          <h3>Club · €15/month</h3>
+          <p>Get unlimited reports for one team, with key players and frequent passing pairs highlighted. Check whether the team still relies on the same midfielder after a change of formation.</p>
         </article>
         <article class="card">
-          <h3>Team Collaboration</h3>
-          <p>Modular architecture built so every team member can develop their section with visual consistency.</p>
+          <h3>Academy · €39/month</h3>
+          <p>Give all your coaches access to the Club features for up to eight teams under one account. Coaches can bring their own passing maps to a joint review and share training ideas.</p>
         </article>
       </div>
     </section>
+
 
     <section class="people">
       <h2>How our team works</h2>

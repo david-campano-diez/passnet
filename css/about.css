@@ -53,6 +53,52 @@ figcaption {
   margin-bottom: 0;
 }
 
+.example {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: 1rem;
+  background: #e5f5ef;
+}
+
+.example p:last-child {
+  margin-bottom: 0;
+}
+
+.example figure {
+  width: 100%;
+  padding: 1.25rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.example figcaption {
+  margin: 0;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.pass-counts {
+  list-style: none;
+  font-size: .95rem;
+}
+
+.pass-counts li {
+  margin-top: .75rem;
+}
+
+.pass-counts strong {
+  float: right;
+}
+
+.pass-counts meter {
+  display: block;
+  width: 100%;
+}
+
+
 .features .grid-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   margin-top: 1.25rem;
@@ -90,7 +136,7 @@ figcaption {
 }
 
 @media (max-width: 900px) {
-  .features .grid-3, .intro, .goals, .roster {
+  .features .grid-3, .example, .intro, .goals, .roster {
     grid-template-columns: 1fr;
   }
 
