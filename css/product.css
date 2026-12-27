@@ -65,3 +65,34 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Features and use cases */
+.product-section .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-section .plan-note {
+  margin: auto 0 0;
+  color: #047857;
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+.use-cases {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.use-cases article {
+  padding-left: 1.25rem;
+  border-left: 3px solid var(--color-accent);
+}
+
+@media (max-width: 800px) {
+  .use-cases {
+    grid-template-columns: 1fr;
+  }
+}
