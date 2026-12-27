@@ -122,6 +122,23 @@ Building PassNet allowed the team to combine startup planning with practical web
 
 ## How to Run Locally
 
+### Opening an archive
+
+Extract the entire project before opening its `index.html`. Some archive viewers
+copy only the selected HTML file into a temporary folder. If the homepage cannot
+find the local styles, it tries to load the published styles and images from
+GitHub Pages. This fallback needs internet access and may show older assets.
+
+For a portable ZIP, run `python tools/package.py ../PassNet.zip` from the repository
+root with Python 3 and Git. Choose a new output filename for each build.
+The ZIP contains a standalone `index.html` preview, a `passnet/` folder with the
+tracked working files, and `changes.log` from Git. It excludes the private `.git`
+directory. Open the top-level preview directly or extract everything to edit the
+source. The preview embeds local styles, scripts, images and CVs. Google Fonts
+use fallback fonts offline. Rebuild the ZIP after any changes.
+
+### From a checkout
+
 1. Clone the repository: `git clone https://github.com/david-campano-diez/passnet.git`
 2. Open the project folder in VS Code.
 3. Open `index.html` in your browser (or use the **Live Server** extension).

@@ -140,5 +140,23 @@
       </div>
     </div>
   </footer>
+  <script>
+    // Archive viewers sometimes extract just index.html into a temporary folder.
+    // Keep local links whenever the project folder is available.
+    if (location.protocol === 'file:') {
+      window.addEventListener('load', () => {
+        const styles = document.querySelectorAll('link[href^="css/"]');
+        if (!styles.length || getComputedStyle(document.documentElement).getPropertyValue('--color-primary')) return;
+        const site = 'https://david-campano-diez.github.io/passnet/';
+        for (const link of styles) link.href = site + link.getAttribute('href');
+        for (const image of document.querySelectorAll('img[src^="assets/"]')) {
+          if (!image.naturalWidth) image.src = site + image.getAttribute('src');
+        }
+        for (const link of document.querySelectorAll('a[href^="public/"]')) {
+          link.href = site + link.getAttribute('href');
+        }
+      });
+    }
+  </script>
 </body>
 </html>
