@@ -1,5 +1,21 @@
-main { max-width: 600px; margin: 0 auto; padding: 20px; }
-#contact-form { display: flex; flex-direction: column; gap: 8px; }
-#contact-form input, #contact-form select, #contact-form textarea { font: inherit; padding: 8px; }
-#contact-form .check input { width: auto; }
-#contact-form button { font: inherit; padding: 10px; cursor: pointer; }
+/* Dark background and green accent, like the header */
+body { background: #0b132b; }
+main.container h1, main.container h2 { color: #fff; }
+main.container p { color: #cbd5e1; }
+.intro { text-align: center; margin-bottom: 3rem; }
+.intro h1 { font-size: 2.4rem; }
+.intro h1::after { content: ""; display: block; width: 60px; height: 4px; margin: 0.75rem auto; background: var(--color-accent); }
+.site-footer { border-top: 1px solid #1e2a47; }
+main.container { max-width: 900px; }
+.layout { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 3rem; }
+#contact-form { flex: 2 1 320px; display: flex; flex-direction: column; gap: 0.5rem; }
+aside { flex: 1 1 220px; }
+aside h2 { font-size: 1.2rem; }
+#contact-form label { color: #fff; font-weight: 600; margin-top: 0.5rem; }
+#contact-form input, #contact-form select, #contact-form textarea { font: inherit; color: #fff; background: #131d3b; padding: 0.75rem; border: 1px solid #2b3a5c; border-radius: 8px; }
+#contact-form input:focus, #contact-form select:focus, #contact-form textarea:focus { outline: 2px solid var(--color-accent); }
+#contact-form input[type=checkbox] { accent-color: var(--color-accent); }
+#contact-form .check { display: flex; gap: 0.5rem; align-items: center; font-weight: 400; margin: 0.75rem 0; }
+.check a { color: var(--color-accent); text-decoration: underline; }
+aside a { display: inline-block; margin-top: 1rem; color: var(--color-accent); font-weight: 600; }
+.note { margin-top: 2rem; font-size: 0.85rem; }

@@ -1,56 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact | PassNet</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — PassNet</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/member.css">
   <link rel="stylesheet" href="../css/contact.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="product.html">Product</a>
-      <a href="team.html">Team</a>
-      <a href="blog.html">Blog</a>
-      <a href="partners.html">Partners</a>
-      <a href="contact.html" class="active">Contact</a>
-      <a href="faq.html">FAQ</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">Pass<span>Net</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <main>
-    <h1>Contact us</h1>
-    <p>Ask for a demo or tell us about your club.</p>
-    <form id="contact-form" novalidate>
-      <label for="name">Name</label>
-      <input id="name" name="name" required>
 
-      <label for="email">Email</label>
-      <input id="email" name="email" type="email" required>
-
-      <label for="club">Club (optional)</label>
-      <input id="club" name="club">
-
-      <label for="type">Type of enquiry</label>
-      <select id="type" name="type" required>
-        <option value="">Choose one</option>
-        <option>Demo request</option>
-        <option>Information</option>
-        <option>Partnership</option>
-      </select>
-
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-
-      <label class="check"><input type="checkbox" name="privacy" required> I accept the <a href="faq.html">privacy policy</a></label>
-
-      <button type="submit">Send message</button>
-      <p id="form-status" role="status"></p>
-    </form>
+  <main class="container">
+    <div class="intro">
+      <h1>Contact us</h1>
+      <p>Ask for a demo or tell us about your club.</p>
+    </div>
+    <div class="layout">
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="club">Club (optional)</label>
+        <input id="club" name="club">
+        <label for="type">Type of enquiry</label>
+        <select id="type" name="type" required>
+          <option value="">Choose one</option>
+          <option>Demo request</option>
+          <option>Information</option>
+          <option>Partnership</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <label class="check"><input type="checkbox" name="privacy" required> <span>I accept the <a href="faq.html#legal">privacy policy</a></span></label>
+        <button type="submit" class="btn-primary">Send message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+      <aside>
+        <h2>Before you write</h2>
+        <p>Many questions about plans and data are already answered.</p>
+        <a href="faq.html" >Read the FAQ →</a>
+        <p class="note">This is a demo form. Nothing is sent or saved.</p>
+      </aside>
+    </div>
   </main>
-  <footer>
-    <p>&copy; 2026 PassNet. Fictional startup for a university project.</p>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 PassNet. Academic Startup Project.</p>
+    </div>
   </footer>
   <script src="../js/contact.js"></script>
 </body>

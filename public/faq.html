@@ -1,60 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FAQ and legal | PassNet</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ — PassNet</title>
   <link rel="stylesheet" href="../css/global.css">
-  <link rel="stylesheet" href="../css/contact.css">
+  <link rel="stylesheet" href="../css/member.css">
+  <link rel="stylesheet" href="../css/faq.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="product.html">Product</a>
-      <a href="team.html">Team</a>
-      <a href="blog.html">Blog</a>
-      <a href="partners.html">Partners</a>
-      <a href="contact.html">Contact</a>
-      <a href="faq.html" class="active">FAQ</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">Pass<span>Net</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="faq.html" aria-current="page">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <main>
-    <h1>Frequently asked questions</h1>
-    <details>
-      <summary>What is PassNet?</summary>
-      <p>A platform that turns the passes of a football match into a network graph and a report.</p>
-    </details>
-    <details>
-      <summary>Who is it for?</summary>
-      <p>Modest clubs and youth academies.</p>
-    </details>
-    <details>
-      <summary>How much does it cost?</summary>
-      <p>The planned prices are Cantera (free), Club (€29 per month) and Pro (€99 per month).</p>
-    </details>
-    <details>
-      <summary>What data do you need?</summary>
-      <p>A list of the passes in a match: who passed the ball and who received it.</p>
-    </details>
-    <details>
-      <summary>Can I buy it today?</summary>
-      <p>No. PassNet is a fictional startup created for a university project.</p>
-    </details>
-    <details>
-      <summary>How can I ask for a demo?</summary>
-      <p>Use our <a href="contact.html">contact form</a>. Remember that it is only a demonstration.</p>
-    </details>
 
-    <h2>Terms of use</h2>
-    <p>This website is a university project. PassNet does not sell any real product or service, and the prices and features shown are examples. The companies named on the Partners page have no agreement with PassNet.</p>
-
-    <h2 id="privacy">Privacy policy</h2>
-    <p>The contact form only checks your entries in your browser. PassNet does not send or store them.</p>
-    <p>This site is hosted on GitHub Pages. GitHub may record technical data, such as your IP address, for security purposes.</p>
+  <main class="container">
+    <div class="intro">
+      <h1>How can we help?</h1>
+      <p>Find quick answers about PassNet, our plans and your data.</p>
+    </div>
+    <section id="product">
+      <h2>Product</h2>
+      <details>
+        <summary>What is PassNet?</summary>
+        <p>A platform that turns the passes of a football match into a network graph and a report.</p>
+      </details>
+      <details>
+        <summary>Who is it for?</summary>
+        <p>Modest clubs and youth academies.</p>
+      </details>
+      <details>
+        <summary>What data do you need?</summary>
+        <p>A list of the passes in a match: who passed the ball and who received it.</p>
+      </details>
+    </section>
+    <section id="pricing">
+      <h2>Pricing and demo</h2>
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>The planned prices are Coach (free), Club (€15 per month or €150 per year) and Academy (€39 per month or €390 per year). See the <a href="product.html">plans</a>.</p>
+      </details>
+      <details>
+        <summary>Can I buy it today?</summary>
+        <p>No. PassNet is a fictional startup created for a university project.</p>
+      </details>
+      <details>
+        <summary>How can I ask for a demo?</summary>
+        <p>Use our <a href="contact.html">contact form</a>. It is only a demonstration.</p>
+      </details>
+    </section>
+    <section id="legal">
+      <h2>Terms and privacy</h2>
+      <details>
+        <summary>Terms of use</summary>
+        <p>This website is a university project. PassNet does not sell any real product or service, and the prices and features shown are examples. The companies named on the Partners page have no agreement with PassNet.</p>
+      </details>
+      <details>
+        <summary>Privacy policy</summary>
+        <p>The contact form only checks your entries in your browser. PassNet does not send or store them. This site is hosted on GitHub Pages, and GitHub may record technical data, such as your IP address, for security purposes.</p>
+      </details>
+    </section>
+    <div class="help">
+      <h2>Still have a question?</h2>
+      <a href="contact.html" class="btn-primary">Contact us</a>
+    </div>
   </main>
-  <footer>
-    <p>&copy; 2026 PassNet. Fictional startup for a university project.</p>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 PassNet. Academic Startup Project.</p>
+    </div>
   </footer>
 </body>
 </html>
