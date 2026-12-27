@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="../css/global.css">
   <link rel="stylesheet" href="../css/member.css">
   <link rel="stylesheet" href="../css/pricing.css">
+  <link rel="stylesheet" href="../css/product.css">
   <link rel="icon" type="image/png" href="../assets/images/Passnet_Logo.png">
 </head>
 <body>
@@ -31,9 +32,40 @@
   </header>
 
   <main class="container">
-    <!-- CPO: add the product description, features and use cases above the pricing -->
+    <!-- Product description -->
+    <section class="product-intro" aria-labelledby="product-title">
+      <div>
+        <h1 id="product-title">Understand how your team really plays</h1>
+        <p>PassNet is a web platform for small football clubs and youth academies. You write down who passes to whom during a match, and PassNet turns that list into a passing map and a match report.</p>
+        <p>There are no cameras or GPS vests to buy. One person watching the match is enough.</p>
+        <a href="#pricing-title" class="btn-primary">See the plans</a>
+      </div>
+      <img src="../assets/images/about-passing-map.svg" width="480" height="288"
+           alt="Sample passing map with thick lines through midfield and a single thin line to the right winger.">
+    </section>
+
+    <!-- How it works -->
+    <section class="product-section" aria-labelledby="how-title">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Record the passes</h3>
+          <p>An assistant, a parent or a substitute notes each completed pass: the player who gives it and the player who receives it.</p>
+        </li>
+        <li>
+          <h3>See the passing map</h3>
+          <p>Each player becomes a point and each connection becomes a line. The more passes between two players, the thicker the line.</p>
+        </li>
+        <li>
+          <h3>Plan the next session</h3>
+          <p>The match report shows the main connections, so you can choose what to work on in training.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CPO: add the features and use cases here -->
     <section aria-labelledby="pricing-title">
-      <h1 id="pricing-title">Pricing</h1>
+      <h2 id="pricing-title">Pricing</h2>
       <p>Plans for grassroots football. These are planned launch prices.</p>
       <label class="billing"><input type="checkbox" id="yearly"> Pay yearly (2 months free)</label>
       <div class="plans">

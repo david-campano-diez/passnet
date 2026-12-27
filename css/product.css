@@ -1,0 +1,67 @@
+/* Product page: description and steps */
+.product-intro {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: center;
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+  background: var(--color-primary);
+  border-radius: var(--radius-lg);
+}
+
+.product-intro h1 {
+  color: white;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.product-intro p {
+  color: #d3deec;
+}
+
+.product-intro img {
+  width: 100%;
+}
+
+.product-section {
+  margin: 3.5rem 0;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  list-style: none;
+  counter-reset: step;
+}
+
+/* The number of each step is added by CSS */
+.steps li {
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+/* The sticky header must not cover the pricing title */
+#pricing-title {
+  scroll-margin-top: 8rem;
+}
+
+@media (max-width: 800px) {
+  .product-intro,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
