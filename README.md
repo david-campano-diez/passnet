@@ -42,27 +42,65 @@ Each team member was assigned a startup role based on individual skills, interes
 
 ## 3. Navigation Map (Sitemap) & Project Structure
 
+### Navigation Map
+
+```text
+Home (index.html)
+├── Product (public/product.html)
+├── About (public/about.html)        # Links to the same six profiles as Team
+├── Team (public/team.html)
+│   ├── Jaime Caruana Balboa (public/jaime.html)
+│   ├── Rodrigo Ariza Dopico (public/rodrigo.html)
+│   ├── Yahia Borhane Assas (public/yahia.html, planned)
+│   ├── Laura García de Vinuesa Fernández (public/laura.html)
+│   ├── Jorge Vila Pascual (public/jorge.html)
+│   └── David Campano Díez (public/david.html)
+├── Partners (public/partners.html)
+├── Blog (public/blog.html)          # Links to Product and About
+├── FAQ (public/faq.html)            # Links to Product and Contact
+└── Contact (public/contact.html)
+
+Missing URL → 404.html → Home
+```
+
+### Project Structure
+
 ```text
 passnet/
 ├── assets/
-│   ├── images/          # Real team member photos, icons, and visual assets
-│   └── docs/            # Downloadable PDF CVs and startup documents
+│   ├── images/          # Team photos, PassNet logo, and passing map
+│   └── docs/            # Downloadable PDF CVs
 ├── css/
 │   ├── global.css       # Design tokens (:root), reset, layout, shared header/footer
 │   ├── home.css         # Styles specific to index.html
+│   ├── product.css      # Product walkthrough and use cases
+│   ├── pricing.css      # Pricing table and billing controls
+│   ├── about.css        # Company story and passing network explanation
+│   ├── team.css         # Organizational chart
+│   ├── member.css       # Shared profile layouts and photo galleries
+│   ├── partners.css     # Partner cards
+│   ├── blog.css         # Featured article and posts
 │   ├── faq.css          # Styles specific to public/faq.html
 │   └── contact.css      # Styles specific to public/contact.html
 ├── data/                # Static JSON data files (optional)
 ├── js/                  # Client-side JavaScript modules
+│   ├── contact.js       # Form validation and feedback
+│   └── pricing.js       # Monthly and annual price switching
 ├── public/
 │   ├── product.html     # Product details, features, and pricing
-│   ├── about.html       # Mission, vision, and company story
+│   ├── about.html       # Mission, vision, company story, and profile links
 │   ├── team.html        # Organizational chart and links to member pages
-│   ├── david.html       # Individual member page (plus one page per member)
+│   ├── jaime.html       # CEO and CTO
+│   ├── rodrigo.html     # Chief Product Officer
+│   ├── laura.html       # Chief Operating Officer
+│   ├── jorge.html       # Chief Financial Officer
+│   ├── david.html       # Lead Designer and UX/UI Lead
+│   ├── partners.html    # Four prospective football technology partners
 │   ├── blog.html        # News, updates, and case studies
-│   ├── partners.html    # Real partner companies (minimum 4)
-│   ├── contact.html     # Contact / demo request form (client-side validation)
-│   └── faq.html         # Frequently Asked Questions and legal notices
+│   ├── faq.html         # Frequently asked questions and legal notices
+│   └── contact.html     # Contact / demo request form (client-side validation)
+├── tools/
+│   └── package.py       # Portable ZIP preview, project files, and Git history
 ├── index.html           # Main landing page
 ├── 404.html             # Custom error page for GitHub Pages
 ├── LICENSE              # Project license
