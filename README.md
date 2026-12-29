@@ -150,7 +150,7 @@ Laura created the FAQ and legal information and the contact form. She also coord
 Jaime created the ‘About’, ‘Blog’ and ‘Partners’ pages and added both the home page map and feature overview. He also enhanced the plan comparison and worked on menus, problem pages and zipped tests. As noted, David, Laura, Jorge, Rodrigo and Jaime also created their own pages.
 
 - The repository was organized following a clean static web archetype so all members can work in parallel on separate pages and stylesheets.
-- Every team member contributes incrementally with at least **five separate pushes** to ensure proper version tracking.
+- Every team member except Yahia has made at least **five separate pushes** to the repository.
 - Shared header and footer components maintain visual and navigation consistency across the entire application.
 
 ### Team Git Workflow
