@@ -96,10 +96,7 @@
 }
 
 .member-avatar-wrap--jaime .member-avatar {
-  width: 120px;
-  height: 120px;
-  border: 3px solid var(--color-accent);
-  object-position: center 12%;
+  object-position: center top;
 }
 
 .member-role-badge {
