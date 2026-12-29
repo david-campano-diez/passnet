@@ -180,6 +180,10 @@
   border: 3px solid var(--color-accent);
 }
 
+.team-photo--portrait {
+  object-position: center 12%;
+}
+
 .team-role {
   color: #047857;
   font-weight: 600;
