@@ -52,6 +52,10 @@ Jaime took on the extra workload because he enjoys a challenge. Combining the tw
 
 We chose Rodrigo as **CPO** because his studies in Mathematical Engineering and Computer Engineering gave him a useful perspective on both the passing network and the software behind it. His challenge was to explain what a coach could do with the data. On the Product page, he showed how a coach could go from recording passes to reading the map and choosing a training exercise. Rodrigo focused on how the product works while Jorge handled pricing.
 
+### Why we chose Yahia as CMO
+
+We chose Yahia as **CMO** to give one team member responsibility for reaching grassroots clubs and youth academies. While Rodrigo focused on what the product should do and David on how it should look, Yahia's role was to explain why a coach would use it. For example, a campaign could show how a simple passing map helps a coach spot an isolated winger without buying expensive tracking equipment.
+
 ### Why we chose Laura as COO
 
 We chose Laura as **COO** for her organisational skills, her ability to work with others and her interest in football. We asked her to look after the questions a club might have before getting in touch. Giving her responsibility for both the FAQ and the contact form helped keep the privacy notice consistent with how the form works. It checks entries in the browser without sending or storing them.
