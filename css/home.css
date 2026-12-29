@@ -7,6 +7,10 @@
   text-align: center;
 }
 
+.hero h1 {
+  text-wrap: balance;
+}
+
 .hero-accent {
   color: var(--color-accent);
 }
@@ -123,8 +127,48 @@
   margin-bottom: 2rem;
 }
 
+.team-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
 .team-card {
+  flex: 0 1 calc((100% - 3rem) / 3);
+  min-width: min(100%, 18rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
+}
+
+@media (max-width: 1014px) {
+  .team-card {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+}
+
+@media (max-width: 667px) {
+  .team-card {
+    flex-basis: 100%;
+  }
+}
+
+.team-card h3 {
+  text-wrap: balance;
+}
+
+.team-card .btn-secondary {
+  margin-top: auto;
+}
+
+.team-initials {
+  display: grid;
+  place-items: center;
+  background: var(--color-primary);
+  color: var(--color-text-light);
+  font: 700 2rem var(--font-heading);
 }
 
 .team-photo {
@@ -137,7 +181,7 @@
 }
 
 .team-role {
-  color: var(--color-accent);
+  color: #047857;
   font-weight: 600;
   font-size: 0.9rem;
   margin-bottom: 0.5rem;
