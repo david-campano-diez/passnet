@@ -82,12 +82,12 @@ passnet/
 
 ## 5. Partner Selection
 
-We selected real companies genuinely related to PassNet's sector and technology:
+We chose four [prospective partners](public/partners.html) whose tools complement PassNet’s passing networks. This academic project has no agreements with these companies.
 
-1. **`[Partner Company 1]`:** `[Brief explanation of relevance and official website link.]`
-2. **`[Partner Company 2]`:** `[Brief explanation of relevance and official website link.]`
-3. **`[Partner Company 3]`:** `[Brief explanation of relevance and official website link.]`
-4. **`[Partner Company 4]`:** `[Brief explanation of relevance and official website link.]`
+1. **[Veo](https://www.veo.com/)** — Full-pitch footage would help grassroots coaches verify pass sequences they missed from the touchline.
+2. **[Hudl](https://www.hudl.com/)** — Video review would let teams connect a pattern on a passing map to specific decisions players made on the pitch.
+3. **[Sportmonks](https://www.sportmonks.com/)** — Match statistics provide a reference for explaining what a network adds to a pass total, such as which players link defence and attack.
+4. **[Catapult](https://www.catapult.com/)** — Tracking data would help coaches distinguish a lack of movement from a lack of service when a player appears isolated.
 
 ## 6. Description of Our Team Work
 
