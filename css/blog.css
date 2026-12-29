@@ -1,0 +1,105 @@
+main {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: .5rem;
+}
+
+.intro {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+article {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+article p, .intro {
+  color: #475569;
+}
+
+article p:last-child {
+  margin-bottom: 0;
+}
+
+.meta {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  color: #047857;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.meta time {
+  color: #475569;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+article a {
+  color: #047857;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.featured, .posts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.featured {
+  align-items: center;
+  background: var(--color-primary);
+  border: 0;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.featured h2 {
+  color: white;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+.featured p, .featured time, figcaption {
+  color: #d3deec;
+}
+
+.featured .meta, .featured a {
+  color: #6ee7b7;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-size: .9rem;
+  margin-top: .75rem;
+}
+
+.posts {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 860px) {
+  .featured, .posts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  figure {
+    max-width: 32rem;
+    margin-inline: auto;
+  }
+}
