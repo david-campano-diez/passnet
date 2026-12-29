@@ -48,6 +48,22 @@ We chose him as **CTO** because he loves technology and enjoys figuring out why 
 
 Jaime took on the extra workload because he enjoys a challenge. Combining the two roles meant balancing the team's priorities with hands-on work on the website.
 
+### Why we chose Rodrigo as CPO
+
+We chose Rodrigo as **CPO** because his studies in Mathematical Engineering and Computer Engineering gave him a useful perspective on both the passing network and the software behind it. His challenge was to explain what a coach could do with the data. On the Product page, he showed how a coach could go from recording passes to reading the map and choosing a training exercise. Rodrigo focused on how the product works while Jorge handled pricing.
+
+### Why we chose Laura as COO
+
+We chose Laura as **COO** for her organisational skills, her ability to work with others and her interest in football. We asked her to look after the questions a club might have before getting in touch. Giving her responsibility for both the FAQ and the contact form helped keep the privacy notice consistent with how the form works. It checks entries in the browser without sending or storing them.
+
+### Why we chose Jorge as CFO
+
+We chose Jorge as **CFO** because he enjoys maths and has the organisational skills to keep track of costs and pricing across three plans. He put those skills to use by estimating the cost of serving a club, the margin on each subscription and the number of paying clubs needed to break even. His programming skills also helped him build the pricing section of the website.
+
+### Why we chose David as Lead Designer and UX/UI Lead
+
+We chose David as **Lead Designer and UX/UI Lead** because he enjoys interface design and front-end development and knows how to build responsive layouts with HTML and CSS. He turned his choices of colours and typography into shared styles and created a reusable profile template. That let each team member build their own page while keeping the same layout across the site.
+
 ## 3. Navigation Map (Sitemap) & Project Structure
 
 ### Navigation Map
