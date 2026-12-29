@@ -110,13 +110,26 @@ passnet/
 
 ## 4. Technologies Used
 
-- **HTML5:** Semantic structure (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`) with consistent `lang="en"` attributes and accessible relative paths (`../` inside `/public/`).
+- **HTML5:**
+  - **Page structure:** We chose static HTML so visitors can explore PassNet and compare plans without signing in. Each page uses `<header>`, `<nav>`, `<main>` and `<footer>` to separate navigation from the main content. We set `lang="en"` to identify the language of the site.
+  - **Navigation and accessibility:** The `aria-current` attribute identifies the active menu item. Each Blog post has its own `<article>`, and the pricing table uses `<th scope="col">` for plans and `<th scope="row">` for features. These headings help screen readers associate each value with the right plan and feature.
+  - **Relative links:** Pages in `public/` link directly to one another and use `../` to reach shared files one level above. This lets visitors open the site under the GitHub Pages project path or from a fully extracted project folder.
 - **CSS3 (Modular Architecture & Design System):**
-  - **`css/global.css`:** Acts as our centralized design system. Defines global CSS variables (`:root` for the corporate color palette, typography, spacing, and shadows) as well as shared styles for the common `header` and `footer` components.
-  - **Page-specific stylesheets:** Each key view has its own dedicated CSS file (`css/home.css`, `css/contact.css`, `css/faq.css`, `css/team.css`, `css/member.css`) to keep the codebase clean, modular, and easy to maintain across team members.
-  - **Responsive Design:** Implemented flexible layouts using **Flexbox** and **CSS Grid**, combined with media queries to ensure a seamless experience across both mobile and desktop screens.
-- **Client-Side JavaScript:** Used for interactive components and client-side form validation without requiring a backend server.
-- **Git & GitHub Pages:** Used for version control, incremental team collaboration, and static web hosting.
+  - **`css/global.css`:** Every page loads this stylesheet. We use `:root` variables for colours, fonts, spacing, border radii and shadows, and shared rules for margins, headers and footers.
+  - **Responsive design:** Flexbox aligns the logo and navigation menu. CSS Grid lets the Partners cards move from two columns to one as the screen narrows. Media queries adjust the layout for smaller screens.
+  - **Page-specific stylesheets:** We keep pricing rules in `css/pricing.css` and profile styles in `css/member.css` so changes to the pricing table stay separate from profile layouts. We learned that later CSS rules can override shared styles and that copies of the same header can differ. We therefore compared the rendered pages manually as well as checking the code.
+- **Graphics & Documents:**
+  - **Passing map:** We used SVG for the passing network so the lines stay sharp as the diagram resizes. The caption on About explains that thicker lines represent more passes exchanged between two players, counting both directions.
+  - **Images and CVs:** We store team photographs in `assets/images/` and downloadable PDF CVs in `assets/docs/`. Alternative text describes meaningful images for visitors who cannot see them.
+- **Client-Side JavaScript:**
+  - **Pricing:** When Product loads and whenever the visitor changes the **Pay yearly** checkbox, `showPrices()` in `js/pricing.js` reads each price’s `data-monthly` or `data-yearly` value and updates its `textContent`. The plan cards and comparison table store their own values, so we need to check both billing periods in both places whenever a price changes.
+  - **Contact form:** The submit handler in `js/contact.js` calls `preventDefault()` to stop the browser from sending the form. It trims leading and trailing spaces before calling `checkValidity()` so a message containing only spaces counts as empty. If validation fails, `reportValidity()` highlights the field and the page displays feedback. Valid entries trigger a demo confirmation and `form.reset()`. A real enquiry service would need a server and a plan for processing and protecting the information it receives.
+- **Git, GitHub Pages & ZIP Packaging:**
+  - **Version control and hosting:** Git records the team’s changes in commits. GitHub Pages serves the HTML, CSS, JavaScript and assets directly from the project, so visitors need only a browser.
+  - **Python:** We use Python only to build the ZIP. The script `tools/package.py` embeds local resources in a standalone preview, keeps the tracked project files under `passnet/` and exports the Git commit history to `changes.log`. Embedding resources makes the preview larger, but it lets compatible archive viewers open a single HTML file without extracting the other files first. We rebuild the ZIP after the final commit so the source files and log reflect the same revision.
+- **AI-Assisted Development:**
+  - **Code and diagrams:** We used AI to help generate code and diagrams, organise navigation menus and identify broken links. We reviewed the suggested changes against each page’s requirements and tested the results in the browser.
+  - **Reviewing a proposed fix:** For the custom 404 page, we checked how the browser resolved links when the missing address was inside a subfolder. Setting `<base href="/passnet/">` makes the browser resolve relative links from the project root on GitHub Pages. We tested the styling and the Home link from a missing profile address. Since the base path depends on the repository name, we would need to review it if the repository were renamed.
 
 ## 5. Partner Selection
 
