@@ -179,7 +179,18 @@ Building PassNet allowed the team to combine startup planning with practical web
 
 ### Opening an archive
 
-Download and unarchive the project. Then open ‘index.html’ in a browser to view the site. To create a new zipped archive from a Git version, at the root of the project run ‘python tools/package.py ../PassNet.zip’ – providing both Python 3 and Git are installed. Select an un-used file name. The test version may then be viewed without requiring an internet connection – using alternative fonts where necessary.
+Extract the entire project before opening its `index.html`. Some archive viewers
+copy only the selected HTML file into a temporary folder. If the homepage cannot
+find the local styles, it tries to load the published styles and images from
+GitHub Pages. This fallback needs internet access and may show older assets.
+
+For a portable ZIP, run `python tools/package.py ../PassNet.zip` from the repository
+root with Python 3 and Git. Choose a new output filename for each build.
+The ZIP contains a standalone `index.html` preview, a `passnet/` folder with the
+tracked working files, and `changes.log` from Git. It excludes the private `.git`
+directory. Open the top-level preview directly or extract everything to edit the
+source. The preview embeds local styles, scripts, images and CVs. Google Fonts
+use fallback fonts offline. Rebuild the ZIP after any changes.
 
 ### From a checkout
 
