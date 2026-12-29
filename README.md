@@ -40,6 +40,14 @@ Each team member was assigned a startup role based on individual skills, interes
 | **Jorge Vila Pascual** | CFO | Budgeting, financial planning, pricing plans, and unit economics. |
 | **David Campano Díez** | Lead Designer / UX-UI Lead | Brand identity, visual design system, CSS architecture, homepage layout, and interface usability. |
 
+### Why we chose Jaime as CEO and CTO
+
+We chose Jaime as **CEO** because he had experience leading groups as a volunteer teacher and a camp counsellor. Teaching English and maths to young children taught him to explain ideas clearly, while organising camp activities gave him practice coordinating a group and taking responsibility for its safety. Those skills help him set priorities and make sure everyone on the team understands them.
+
+We chose him as **CTO** because he loves technology and enjoys figuring out why something is not working. For example, when the navigation looked different from one page to another, he investigated how the stylesheets interacted and tested the fix on desktop and mobile.
+
+Jaime took on the extra workload because he enjoys a challenge. Combining the two roles meant balancing the team's priorities with hands-on work on the website.
+
 ## 3. Navigation Map (Sitemap) & Project Structure
 
 ### Navigation Map
