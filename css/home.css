@@ -180,6 +180,20 @@
   border: 3px solid var(--color-accent);
 }
 
+.team-photo--jaime {
+  display: block;
+  overflow: hidden;
+  background: linear-gradient(160deg, #eee8d8, #dfd6c3 55%, #cfc5b2);
+}
+
+.team-photo--jaime img {
+  width: 100%;
+  height: 100%;
+  padding-inline: 8.64%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
 .team-role {
   color: #047857;
   font-weight: 600;
