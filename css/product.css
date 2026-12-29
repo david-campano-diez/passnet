@@ -59,6 +59,12 @@
   scroll-margin-top: 8rem;
 }
 
+@media (max-width: 960px) {
+  #pricing-title {
+    scroll-margin-top: 13rem;
+  }
+}
+
 @media (max-width: 800px) {
   .product-intro,
   .steps {
