@@ -129,11 +129,19 @@ We chose four [prospective partners](public/partners.html) whose tools complemen
 
 ## 6. Description of Our Team Work
 
+As indicated by the repository, David created the initial set-up including the home page, team information and branded ‘problem’ page. These provided a foundation for others to add their own pages.
+
+Laura created the FAQ and legal information and the contact form. She also coordinated to make page layouts correspond with Product. Jorge created the pricing plan and explained the business model. Rodrigo composed information relating to products, core features, workflow and coaching scenarios. To combine everyone’s work on Product, both the feature comparison and billing switch were made to match the published prices.
+
+Jaime created the ‘About’, ‘Blog’ and ‘Partners’ pages and added both the home page map and feature overview. He also enhanced the plan comparison and worked on menus, problem pages and zipped tests. As noted, David, Laura, Jorge, Rodrigo and Jaime also created their own pages.
+
 - The repository was organized following a clean static web archetype so all members can work in parallel on separate pages and stylesheets.
 - Every team member contributes incrementally with at least **five separate pushes** to ensure proper version tracking.
 - Shared header and footer components maintain visual and navigation consistency across the entire application.
 
 ### Team Git Workflow
+
+For common files, individuals first examine the most up-to-date version from the relevant branch and then add only those files which they wish to modify. They then check differences before committing and pushing their modifications. Again, the online version is also checked since files may be present on a user’s computer without being recognised by Git.
 
 ```bash
 git pull
