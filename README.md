@@ -129,6 +129,7 @@ passnet/
   - **Python:** We use Python only to build the ZIP. The script `tools/package.py` embeds local resources in a standalone preview, keeps the tracked project files under `passnet/` and exports the Git commit history to `changes.log`. Embedding resources makes the preview larger, but it lets compatible archive viewers open a single HTML file without extracting the other files first. We rebuild the ZIP after the final commit so the source files and log reflect the same revision.
 - **AI-Assisted Development:**
   - **Code and diagrams:** We used AI to help generate code and diagrams, organise navigation menus and identify broken links. We reviewed the suggested changes against each page’s requirements and tested the results in the browser.
+  - **Presentation:** We also used AI to help refine the wording of our presentation and create diagrams to illustrate our ideas.
   - **Reviewing a proposed fix:** For the custom 404 page, we checked how the browser resolved links when the missing address was inside a subfolder. Setting `<base href="/passnet/">` makes the browser resolve relative links from the project root on GitHub Pages. We tested the styling and the Home link from a missing profile address. Since the base path depends on the repository name, we would need to review it if the repository were renamed.
 
 ## 5. Partner Selection
