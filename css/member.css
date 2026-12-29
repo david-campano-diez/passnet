@@ -95,13 +95,6 @@
   display: block;
 }
 
-.member-avatar-wrap--jaime .member-avatar {
-  width: 120px;
-  height: 120px;
-  border: 3px solid var(--color-accent);
-  object-position: center 12%;
-}
-
 .member-role-badge {
   display: inline-block;
   font-size: 0.78rem;
