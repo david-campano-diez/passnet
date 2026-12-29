@@ -187,7 +187,13 @@ git push
   
 ## 8. Conclusions
 
-Building PassNet allowed the team to combine startup planning with practical web development skills. Using a modular CSS architecture and an incremental Git workflow made collaboration smoother, improved code organization, and prepared the project for reliable deployment on GitHub Pages.
+The question we found most useful was which teammates a player connects. If nearly every move from defence to attack passes through one midfielder, what happens when an opponent marks that player closely? A simple pass log can reveal that pattern, but the coach needs match context to judge whether it reflects a deliberate tactic or a lack of alternatives.
+
+Our next test would be to ask a grassroots coach to record the passes in one half, interpret the resulting map and choose a training exercise. For example, the coach might ask the team to practise building an attack through either full-back. We would ask how much of the game the coach could follow while logging passes and which detail on the map influenced the choice of exercise.
+
+Dividing the site by page gave us room to work independently. We learned that shared navigation, prices and asset paths still needed a joint review because a change on one page could affect what visitors found on another. Static hosting made the demo easy to publish, but a sample report alone could not tell us how long it would take a coach to produce one after a real match.
+
+Our main development lesson was to test the whole journey from the published homepage. We now consider a route complete only when a visitor can follow it to the intended destination and view the image, read the sample report or open the correct CV.
 
 ## How to Run Locally
 
