@@ -161,6 +161,15 @@ git push
 - **Visual consistency of the logo and navigation bar:**
   - *Problem:* Navigating between root pages (`index.html`) and subpages inside `/public/` occasionally broke relative logo links or visual alignment.
   - *Solution:* Standardized relative paths (`../` inside `/public/`) and unified shared CSS classes and transitions for the navigation bar across the entire site.
+- **Missing links in the navigation menu:**
+  - *Problem:* Some pages used an older menu that omitted Blog and Partners, so visitors had to return to Home to reach those sections.
+  - *Solution:* Used the homepage menu as the reference for all eight destinations and their order. On individual profiles, we highlighted Team to show which section the visitor was in.
+- **Unstyled 404 page on nested URLs:**
+  - *Problem:* GitHub Pages kept the missing URL in the address bar. For a missing page inside `public/`, the browser looked for the stylesheet in `public/css/`, leaving the error page unstyled.
+  - *Solution:* Added `<base href="/passnet/">` to `404.html` so styles, images and navigation links resolve from the project root. A script removes the base when opening the file locally or serving it outside `/passnet/`.
+- **Missing styles and images in ZIP previews:**
+  - *Problem:* Some archive viewers opened only `index.html` in a temporary folder, leaving the browser unable to load the accompanying CSS and images.
+  - *Solution:* Added an online fallback for missing homepage assets and created `tools/package.py` to embed local resources in a standalone offline preview while preserving the original project files in the ZIP.
   
 ## 8. Conclusions
 
