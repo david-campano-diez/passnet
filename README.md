@@ -52,9 +52,12 @@ Jaime took on the extra workload because he enjoys a challenge. Combining the tw
 
 We chose Rodrigo as **CPO** because his studies in Mathematical Engineering and Computer Engineering gave him a useful perspective on both the passing network and the software behind it. His challenge was to explain what a coach could do with the data. On the Product page, he showed how a coach could go from recording passes to reading the map and choosing a training exercise. Rodrigo focused on how the product works while Jorge handled pricing.
 
+
+
 ### Why we chose Yahia as CMO
 
-We chose Yahia as **CMO** to give one team member responsibility for reaching grassroots clubs and youth academies. While Rodrigo focused on what the product should do and David on how it should look, Yahia's role was to explain why a coach would use it. For example, a campaign could show how a simple passing map helps a coach spot an isolated winger without buying expensive tracking equipment.
+We chose Yahia as **CMO** because of his experience in entrepreneurship, startup marketing and digital communications. His background in running an online clothing business helped him understand customer needs and brand positioning. He applied these skills by expanding the Blog, improving the Partners page and identifying the strategic value of potential partnerships. His main objective is to communicate PassNet's value to grassroots football clubs and youth academies.
+
 
 ### Why we chose Laura as COO
 
@@ -120,6 +123,7 @@ passnet/
 │   ├── team.html        # Organizational chart and links to member pages
 │   ├── jaime.html       # CEO and CTO
 │   ├── rodrigo.html     # Chief Product Officer
+│   ├── yahia.html       # Chief Marketing Officer
 │   ├── laura.html       # Chief Operating Officer
 │   ├── jorge.html       # Chief Financial Officer
 │   ├── david.html       # Lead Designer and UX/UI Lead
@@ -160,14 +164,25 @@ passnet/
   - **Presentation:** We also used AI to help refine the wording of our presentation.
   - **Reviewing a proposed fix:** For the custom 404 page, we checked how the browser resolved links when the missing address was inside a subfolder. Setting `<base href="/passnet/">` makes the browser resolve relative links from the project root on GitHub Pages. We tested the styling and the Home link from a missing profile address. Since the base path depends on the repository name, we would need to review it if the repository were renamed.
 
+
 ## 5. Partner Selection
 
-We chose four [prospective partners](public/partners.html) whose tools complement PassNet’s passing networks. This academic project has no agreements with these companies.
+We chose four [prospective partners](public/partners.html) whose expertise complements PassNet's mission of making football analytics accessible to grassroots clubs and youth academies.
 
-1. **[Veo](https://www.veo.com/)** — Full-pitch footage would help grassroots coaches verify pass sequences they missed from the touchline.
-2. **[Hudl](https://www.hudl.com/)** — Video review would let teams connect a pattern on a passing map to specific decisions players made on the pitch.
-3. **[Sportmonks](https://www.sportmonks.com/)** — Match statistics provide a reference for explaining what a network adds to a pass total, such as which players link defence and attack.
-4. **[Catapult](https://www.catapult.com/)** — Tracking data would help coaches distinguish a lack of movement from a lack of service when a player appears isolated.
+Our selection is based on their relevance to football technology, potential value for coaches and opportunities for future product development.
+
+1. **[Veo](https://www.veo.com/)** — Veo provides automated sports cameras for recording football matches. Its technology could help coaches verify passing events, improve data accuracy and review tactical situations that are difficult to observe from the touchline.
+
+2. **[Hudl](https://www.hudl.com/)** — Hudl provides video and performance analysis tools. Combining match footage with PassNet's passing networks could help coaches identify isolated players, understand tactical decisions and communicate improvements to their teams.
+
+3. **[Sportmonks](https://www.sportmonks.com/)** — Sportmonks provides football statistics and match data through its API. Its data could complement PassNet's match reports, support performance comparisons and contribute to future analytical features, subject to data availability and licensing.
+
+4. **[Catapult](https://www.catapult.com/)** — Catapult develops player tracking and sports performance technology. Its data could complement passing networks by providing additional information about player movement, positioning and physical performance.
+
+Together, these four companies cover complementary areas of football technology: match recording, video analysis, football data and player tracking. Their expertise could support PassNet's future development and strategic growth.
+
+These companies are prospective partners selected for academic purposes. PassNet currently has no formal agreements or implemented integrations with them.
+
 
 ## 6. Description of Our Team Work
 
@@ -175,10 +190,16 @@ As indicated by the repository, David created the initial set-up including the h
 
 Laura created the FAQ and legal information and the contact form. She also coordinated to make page layouts correspond with Product. Jorge created the pricing plan and explained the business model. Rodrigo composed information relating to products, core features, workflow and coaching scenarios. To combine everyone’s work on Product, both the feature comparison and billing switch were made to match the published prices.
 
-Jaime created the ‘About’, ‘Blog’ and ‘Partners’ pages and added both the home page map and feature overview. He also enhanced the plan comparison and worked on menus, problem pages and zipped tests. As noted, David, Laura, Jorge, Rodrigo and Jaime also created their own pages.
+Jaime created the ‘About’, ‘Blog’ and ‘Partners’ pages and added both the home page map and feature overview. He also enhanced the plan comparison and worked on menus, problem pages and zipped tests. As noted, David, Laura, yahia, Jorge, Rodrigo and Jaime also created their own pages.
+
+
+
+Yahia created his personal CMO profile, added his CV, photographs and GitHub profile link, and updated his profile picture on the homepage. He expanded the Blog with educational and marketing content aimed at grassroots coaches and youth academies. He also improved the Partners page and updated the README with the justification and strategic value of the four prospective partners.
+
+
 
 - The repository was organized following a clean static web archetype so all members can work in parallel on separate pages and stylesheets.
-- Every team member except Yahia has made at least **five separate pushes** to the repository.
+- Every team member has made at least **five separate pushes** to the repository.
 - Shared header and footer components maintain visual and navigation consistency across the entire application.
 
 ### Team Git Workflow
